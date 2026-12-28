@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stethoscope Souls</title>
+<meta name="claude:search" content="Website draft for Stethoscope Souls, a student-led initiative on perfectionism, systemic bias and the mental health of future women in medicine. Visitors browse about, pillars, interviews, research and get involved pages, and search the interviews and articles. Light purple throughout, with a graph-paper look and a dot-matrix heart and a stethoscope that visitors move to send pulses through it.">
+<!--
+  HOW TO EDIT THIS SITE
+  1. Links, impact numbers, pillars, team, interviews and articles: scroll to "EDIT HERE" near the bottom.
+  2. Colors: change the values just below. Each one has a note beside it.
+  3. Headlines and paragraphs: search for the words you see on the page and type over them.
+  4. Anything marked "Draft" or "Sample" on the page still needs your real details.
+  Always keep a copy of the last version that worked.
+-->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@600;800&family=Red+Hat+Text:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light;
+--bg:#f8f4ff;      /* page background */
+--pale:#ece4fe;    /* soft panels */
+--lilac:#d9ccfb;   /* main light purple */
+--deep:#c7b5f8;    /* footer */
+--grid:#cbbaf6;    /* graph-paper lines */
+--line:#b9a5ee;    /* borders */
+--violet:#6236e0;  /* buttons and dots */
+--ink:#1d1140}     /* text */
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;font-weight:700;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.1rem,5vw,3.25rem);font-weight:800;letter-spacing:-.025em}h2{font-size:clamp(1.6rem,3.4vw,2.3rem)}h3{font-size:1.3rem;line-height:1.25}
+p{margin:.7em 0 0;max-width:62ch}a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--violet);outline-offset:3px}
+.band{padding:clamp(40px,6vw,80px) max(5vw,18px)}.in{max-width:1180px;margin:auto}
+/* graph-paper lines behind the purple areas */
+.lilac{background:linear-gradient(var(--grid) 1px,transparent 1px) 0 0/28px 28px,linear-gradient(90deg,var(--grid) 1px,transparent 1px) 0 0/28px 28px,var(--lilac)}.pale{background:var(--pale)}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:8px 22px;border-radius:4px;background:var(--violet);color:#fff;font-weight:600;text-decoration:none}
+.btn:hover{text-decoration:underline}.note{font-size:.9rem}.off{border:1px solid var(--violet);background:none;color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<!-- ============ MENU ============ -->
+<style>
+header{background:var(--lilac);padding:14px max(5vw,18px)}
+header .in{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center;justify-content:space-between}
+.logo{font:700 1.3rem "Red Hat Display",system-ui,sans-serif;text-decoration:none;padding:8px 0}
+nav{display:flex;flex-wrap:wrap;gap:0 20px}
+nav a{display:flex;align-items:center;min-height:44px;text-decoration:none;font-weight:600}
+nav a:hover{text-decoration:underline}
+nav a[aria-current]{text-decoration:underline 3px var(--violet);text-underline-offset:7px}
+</style>
+<header><div class="in">
+  <a class="logo" href="#home">Stethoscope Souls</a>
+  <nav aria-label="Main">
+    <a href="#about">About</a><a href="#pillars">Pillars</a><a href="#interviews">Interviews</a><a href="#research">Research</a><a href="#join">Get involved</a>
+  </nav>
+</div></header>
+
+<main>
+<!-- ============ HOME PAGE ============ -->
+<style>
+.hero{padding-top:clamp(16px,3vw,36px)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.hero p{font-size:1.12rem}.hero .btn{margin-top:24px}
+.scan{margin:0}.scan canvas{display:block;outline:0 solid var(--violet);width:100%;aspect-ratio:1/.92;touch-action:pan-y;cursor:crosshair}
+.scan figcaption{font-size:.92rem;text-align:center}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:32px}
+.three>div{border-top:1px solid var(--line);padding-top:18px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,5vw,72px);align-items:center}
+@media(max-width:760px){.hero .in,.three,.split{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="page" id="p-home">
+  <section class="band lilac hero"><div class="in">
+    <div>
+      <h1>Medicine teaches you to listen. We start with each other.</h1>
+      <p>We’re Stethoscope Souls, a youth organization giving women in medicine a voice, support and a path to change.</p>
+      <a class="btn" href="#join">Get involved</a>
+    </div>
+    <figure class="scan">
+      <canvas id="scan" role="img" aria-label="A heart made of dots, with a stethoscope sending pulses through it"></canvas>
+      <figcaption>Move the stethoscope to send a pulse through the heart.</figcaption>
+    </figure>
+  </div></section>
+
+  <!-- Mission and why -->
+  <style>
+  .mission{font:600 clamp(1.45rem,3vw,2.15rem)/1.3 "Red Hat Display",system-ui,sans-serif;max-width:30ch;margin-top:16px;max-width:900px}
+  </style>
+  <section class="band"><div class="in">
+    <h2>Our mission</h2>
+    <p class="mission">To dismantle the perfectionism and systemic biases that impact the mental health of future women in medicine.</p>
+  </div></section>
+  <section class="band pale"><div class="in split" style="align-items:start">
+    <h2>Why we do this</h2>
+    <div><p style="margin-top:0">Women now fill more than half of the seats in US medical schools. Many still train in a culture that treats doubt as weakness and exhaustion as proof of dedication.</p>
+    <p>We believe future doctors shouldn’t have to choose between caring for others and caring for themselves. So we share honest stories, support each other and study what needs to change.</p></div>
+  </div></section>
+
+  <!-- Impact tracker: numbers come from EDIT HERE -->
+  <style>
+  .count{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:28px}
+  .count div{border-top:3px solid var(--violet);padding-top:14px}
+  .count b,.big{display:block;font:800 clamp(2.4rem,6vw,4rem)/1 "Red Hat Display",system-ui,sans-serif}
+  @media(max-width:760px){.count{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  </style>
+  <section class="band"><div class="in">
+    <h2>Our impact so far</h2>
+    <p id="impact-note"></p>
+    <div class="count" id="impact-list"></div>
+  </div></section>
+
+  <!-- The gap: every number has its source beside it -->
+  <style>
+  .bars{margin-top:28px;display:grid;gap:18px}
+  .bar{display:grid;grid-template-columns:minmax(0,15rem) minmax(0,1fr);gap:6px 24px;align-items:center}
+  .bar i{display:flex;align-items:center;justify-content:flex-end;height:52px;padding-right:14px;border-radius:0 4px 4px 0;background:var(--violet);color:#fff;font:800 1.4rem "Red Hat Display",system-ui,sans-serif}
+  .track{background:var(--bg)}
+  .facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:48px}
+  .src{font-size:.9rem;margin-top:8px}
+  @media(max-width:760px){.bar,.facts{grid-template-columns:minmax(0,1fr)}}
+  </style>
+  <section class="band lilac"><div class="in">
+    <h2>Women enter medicine in the majority. Leadership hasn’t caught up.</h2>
+    <p>Share who are women, United States</p>
+    <div class="bars">
+      <div class="bar"><span>New medical students, 2025–26</span><div class="track"><i style="width:55%">55%</i></div></div>
+      <div class="bar"><span>Practicing physicians, 2025</span><div class="track"><i style="width:39.2%">39%</i></div></div>
+      <div class="bar"><span>Medical school department chairs, 2023</span><div class="track"><i style="width:25%">25%</i></div></div>
+    </div>
+    <p class="src">Sources: <a href="https://wiareport.com/2025/12/women-continue-to-represent-the-majority-of-medical-school-applicants-acceptances-and-enrollments/">Women in Academia Report, 2025</a>; <a href="https://www.aamc.org/data-reports/data/us-physician-workforce-data-dashboard-key-findings">AAMC workforce data, 2026</a>; <a href="https://www.aamc.org/data-reports/data/state-women-academic-medicine-2023-2024-progressing-toward-equity">AAMC State of Women in Academic Medicine</a>. Part of the gap reflects older generations, when fewer women trained as doctors.</p>
+    <div class="facts">
+      <div><span class="big">27%</span><p>of medical students worldwide had depression or depressive symptoms, across studies pooled in 2016.</p><p class="src"><a href="https://pubmed.ncbi.nlm.nih.gov/27923088/">JAMA, 2016</a></p></div>
+      <div><span class="big">16%</span><p>of medical students who screened positive for depression sought psychiatric treatment. Support exists, and more students deserve to reach it.</p><p class="src"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5613659">JAMA, 2016</a></p></div>
+      <div><span class="big">2 times</span><p>Nearly half of women showed impostor syndrome, compared with almost a quarter of men, in a small US study of 138 medical students.</p><p class="src"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5116369/">Int. Journal of Medical Education, 2016</a></p></div>
+    </div>
+  </div></section>
+
+  <!-- Intro to pillars -->
+  <section class="band"><div class="in">
+    <h2>Three pillars, one goal</h2>
+    <div class="three" id="pillar-intro"></div>
+    <a class="btn" style="margin-top:28px" href="#pillars">Explore our pillars</a>
+  </div></section>
+</div>
+
+<!-- ============ ABOUT PAGE (people and positions come from EDIT HERE) ============ -->
+<style>
+.founders{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:32px;margin-top:28px}
+.founders article{display:grid;grid-template-columns:120px minmax(0,1fr);gap:20px;align-items:start}
+.face{display:grid;place-items:center;aspect-ratio:1;border-radius:4px;background:var(--lilac);border:1px solid var(--line);font:800 2.6rem "Red Hat Display",system-ui,sans-serif}
+.jobs{margin:24px 0 0;padding:0;list-style:none}
+.jobs li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:4px 32px;padding:18px 0;border-top:1px solid var(--line)}
+@media(max-width:600px){.jobs li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="page" id="p-about">
+  <section class="band lilac"><div class="in"><h1>About us</h1><p>A student-led team working for a healthier path into medicine.</p></div></section>
+  <section class="band"><div class="in"><h2>Our co-founders</h2><div class="founders" id="founders-list"></div></div></section>
+  <section class="band pale"><div class="in"><h2>Team positions</h2><p class="note">Sample positions, to be confirmed</p><ul class="jobs" id="jobs-list"></ul></div></section>
+</div>
+
+<!-- ============ PILLARS PAGE ============ -->
+<style>
+.pillar{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:16px clamp(24px,5vw,72px);padding:clamp(28px,4vw,48px) 0;border-top:1px solid var(--line)}
+.pillar:first-child{border:0;padding-top:0}.pillar p:first-child{margin-top:0}
+.pillar strong{display:block;margin-top:16px}
+@media(max-width:760px){.pillar{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="page" id="p-pillars">
+  <section class="band lilac"><div class="in"><h1>Our pillars</h1><p>Three programs, each tackling the problem from a different side.</p></div></section>
+  <section class="band"><div class="in" id="pillars-list"></div></section>
+</div>
+
+<!-- ============ INTERVIEWS PAGE (entries come from EDIT HERE) ============ -->
+<style>
+.find{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:16px;margin:24px 0 12px}
+.find label{font-weight:600}
+.find input,.find select{display:block;width:100%;min-height:50px;margin-top:6px;padding:8px 14px;font:inherit;color:inherit;background:#fff;border:1px solid var(--violet);border-radius:4px}
+.hit{padding:22px 0;border-top:1px solid var(--line)}.hit p{margin-top:.35em}
+.story{border-top:1px solid var(--line)}
+.story summary{cursor:pointer;list-style:none;padding:24px 0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 20px;align-items:center}
+.story summary::-webkit-details-marker{display:none}
+.story summary::after{content:"Read";grid-area:1/2/3/3;background:var(--violet);color:#fff;font-weight:600;padding:10px 18px;border-radius:4px}
+.story[open] summary::after{content:"Close"}.story .body{padding-bottom:32px}
+@media(max-width:600px){.find{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="page" id="p-interviews">
+  <section class="band lilac"><div class="in"><h1>Podcast and interviews: coming soon!</h1><p>Soon you’ll be able to search interviews, podcasts and statements from medical professionals.</p></div></section>
+  <section class="band"><div class="in">
+    <h2>Search the library</h2>
+    <div class="find"><label>Search by topic, specialty or word<input id="int-q" type="search" placeholder="Try burnout"></label>
+    <label>Type<select id="int-kind"></select></label></div>
+    <p class="note" id="int-count" role="status"></p><div id="int-list"></div>
+  </div></section>
+</div>
+
+<!-- ============ RESEARCH PAGE (articles come from EDIT HERE) ============ -->
+<div class="page" id="p-research">
+  <section class="band lilac"><div class="in"><h1>Research, education and blog</h1><p>Articles by students and professionals on medicine, healthcare, neuroscience, biomedical science, mental health and more.</p></div></section>
+  <section class="band"><div class="in">
+    <div class="find" style="margin-top:0"><label>Search articles<input id="art-q" type="search" placeholder="Title, author or word"></label>
+    <label>Subject<select id="art-kind"></select></label></div>
+    <p class="note" id="art-count" role="status"></p><div id="art-list"></div>
+  </div></section>
+</div>
+
+<!-- ============ GET INVOLVED PAGE ============ -->
+<div class="page" id="p-join">
+  <section class="band lilac"><div class="in"><h1>Get involved</h1><p>Volunteer, start a chapter or partner with us.</p></div></section>
+  <section class="band"><div class="in">
+    <h2>Volunteer with us</h2>
+    <p>You can volunteer from anywhere, and you don’t need experience. Service hours are available on request. If you’re under 18, the form asks for a parent or guardian’s email.</p>
+    <p data-link="volunteerForm" data-label="Sign up to volunteer"></p>
+    <h3 style="margin-top:44px">What volunteers can do in each pillar</h3>
+    <p class="note">Draft activities, to be confirmed</p>
+    <div class="three" id="volunteer-list" style="margin-top:20px"></div>
+  </div></section>
+  <section class="band lilac"><div class="in split" style="align-items:start">
+    <div><h2>Chapters</h2><p>Bring Stethoscope Souls to your school or community.</p><p data-link="chapters" data-label="Start a chapter"></p></div>
+    <div><h2>Partnerships</h2><p>For organizations, schools and medical professionals who’d like to work with us.</p><p data-link="partnership" data-label="Partner with us"></p></div>
+  </div></section>
+  <section class="band pale"><div class="in"><h2>Contact us</h2><p id="email"></p><p data-link="linktree" data-label="All our links on Linktree"></p></div></section>
+</div>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<style>footer{background:var(--deep)}footer .split{align-items:start}footer p{margin-top:.4em}</style>
+<footer class="band"><div class="in split">
+  <div><h3>Stethoscope Souls</h3><p>A student-led initiative for future women in medicine.</p></div>
+  <div><h3>Need support now?</h3><p>In the US, call or text 988 to reach the Suicide and Crisis Lifeline. Elsewhere, find a local line at <a href="https://findahelpline.com">findahelpline.com</a>. We’re students, so we can’t offer counseling or medical advice.</p></div>
+</div></footer>
+
+<script>
+{
+/* =====================================================================
+   EDIT HERE
+   Type between the "quotes". Keep the quotes and the commas.
+   To add a person, interview or article, copy one whole { ... }, line and
+   paste it underneath. To remove one, delete its whole { ... }, line.
+   ===================================================================== */
+
+// Paste full links that start with https://  An empty "" shows "coming soon".
+const LINKS = {
+  email: "",
+  volunteerForm: "https://docs.google.com/forms/d/16eE2GkOxu_3d7IOZX-S4iIoySC6fCxGleSiEGC3wkkc/viewform",
+  chapters: "",
+  partnership: "",
+  linktree: "",
+};
+
+// Impact tracker. Put a number between the quotes when you have a real one, such as "120".
+const IMPACT = [
+  { number: "", label: "Volunteers" },
+  { number: "", label: "Stories shared" },
+  { number: "", label: "Chapters" },
+  { number: "", label: "Countries reached" },
+];
+
+// When a pillar's text is final, change  draft: true  to  draft: false
+const PILLARS = [
+  { name: "The White Coat Initiative", draft: true,
+    short: "Challenging the bias and pressure behind the white coat.",
+    text: "This pillar looks at who gets to feel they belong in medicine. We name the bias and the pressure to be perfect, and we share what helps.",
+    volunteer: ["Help plan awareness campaigns", "Suggest professionals to interview", "Design posts and posters"] },
+  { name: "Round of Kindness", draft: true,
+    short: "Small acts of care for the people who care for others.",
+    text: "Doctors make rounds to check on patients. This pillar borrows the idea to check on each other, with encouragement for students and healthcare workers.",
+    volunteer: ["Write encouragement cards", "Put together care packages", "Organize a kindness event at school"] },
+  { name: "Stethoscope Souls Research Network", draft: true,
+    short: "Students and professionals learning and publishing together.",
+    text: "This pillar connects people who want to read, write and talk about health. Their articles appear on our Research page.",
+    volunteer: ["Write an article", "Check facts and edit", "Summarize new studies in plain language"] },
+];
+
+const FOUNDERS = [
+  { name: "Co-founder name", role: "Co-founder", bio: "Two sentences: why you started Stethoscope Souls, and something you enjoy outside school." },
+  { name: "Co-founder name", role: "Co-founder", bio: "Two sentences: what brought you to this work, and what you hope will change." },
+];
+
+const POSITIONS = [
+  { title: "Pillar leads", about: "Run one pillar and its volunteers." },
+  { title: "Interview and podcast team", about: "Find guests, prepare questions and edit conversations." },
+  { title: "Research editors", about: "Review articles and check their sources." },
+  { title: "Outreach and social media", about: "Share our work and answer messages." },
+  { title: "Chapter leads", about: "Start and run a local chapter." },
+];
+
+// type can be: "Interview", "Podcast" or "Statement".  link can stay "" until it is ready.
+const INTERVIEWS = [
+  { title: "Finding balance in residency", guest: "Sample guest, pediatrics", type: "Interview", about: "Sample entry about burnout, rest and asking for help.", link: "" },
+  { title: "The first time I felt I belonged", guest: "Sample guest, surgery", type: "Podcast", about: "Sample entry about impostor feelings and mentors.", link: "" },
+  { title: "A note to my younger self", guest: "Sample guest, nursing", type: "Statement", about: "Sample entry about perfectionism.", link: "" },
+];
+
+// Each "quoted" line inside text: [ ] becomes its own paragraph.
+const ARTICLES = [
+  { title: "You’re allowed to be a beginner", author: "Sample article", subject: "Mental health", text: [
+    "Nobody expects a first-week piano student to play a concert. Yet many of us walk into our first science class expecting to already be good at it, and treat every wrong answer as proof that we’re not.",
+    "Being a beginner is not a flaw to hide. It’s the stage where questions are most useful. This week, try asking one out loud before you’ve worked out whether it’s a smart one." ] },
+  { title: "Your first research article goes here", author: "Sample outline", subject: "Neuroscience", text: [
+    "Start with the question, and why it matters to someone who isn’t a scientist.",
+    "Explain what the research found, how many people it studied and what it can’t tell us. Link to each source.",
+    "End with the author’s name, their school or job, and the date." ] },
+];
+
+// The choices in the Subject menu on the Research page
+const SUBJECTS = ["Medicine", "Healthcare", "Neuroscience", "Biomedical", "Mental health", "Other"];
+
+/* ============ END OF EDIT HERE. The code below runs the site. ============ */
+
+const $ = s => document.querySelector(s), all = s => [...document.querySelectorAll(s)];
+const esc = s => String(s).replace(/[&<>"']/g, c => "&#" + c.charCodeAt(0) + ";");
+
+const draftNote = p => p.draft ? `<p class="note">Draft description, to be confirmed</p>` : "";
+$("#impact-list").innerHTML = IMPACT.map(i => `<div><b>${esc(i.number || "–")}</b>${esc(i.label)}</div>`).join("");
+$("#impact-note").textContent = IMPACT.some(i => i.number) ? "Updated by our team as we grow." : "We’re just getting started. Our first numbers are coming soon.";
+$("#pillar-intro").innerHTML = PILLARS.map(p => `<div><h3>${esc(p.name)}</h3><p>${esc(p.short)}</p></div>`).join("");
+$("#pillars-list").innerHTML = PILLARS.map(p => `<article class="pillar"><h2>${esc(p.name)}</h2><div><p>${esc(p.text)}</p>${draftNote(p)}<p><a href="#join">Volunteer with this pillar</a></p></div></article>`).join("");
+$("#volunteer-list").innerHTML = PILLARS.map(p => `<div><h3>${esc(p.name)}</h3><ul style="padding-left:1.2em">${p.volunteer.map(v => `<li>${esc(v)}</li>`).join("")}</ul></div>`).join("");
+$("#founders-list").innerHTML = FOUNDERS.map(t => `<article><div class="face" aria-hidden="true">${esc(t.name[0] || "")}</div><div><h3>${esc(t.name)}</h3><p style="margin-top:0"><b>${esc(t.role)}</b></p><p>${esc(t.bio)}</p></div></article>`).join("");
+$("#jobs-list").innerHTML = POSITIONS.map(j => `<li><h3>${esc(j.title)}</h3><span>${esc(j.about)}</span></li>`).join("");
+
+// Search boxes on the Interviews and Research pages
+const finder = (id, items, kinds, key, card, noun) => {
+  $(`#${id}-kind`).innerHTML = ["All", ...kinds].map(k => `<option>${esc(k)}</option>`).join("");
+  const run = () => {
+    const words = $(`#${id}-q`).value.toLowerCase().split(/\s+/).filter(Boolean), kind = $(`#${id}-kind`).value;
+    const hits = items.filter(i => (kind === "All" || i[key] === kind) && words.every(w => JSON.stringify(Object.values(i)).toLowerCase().includes(w)));
+    $(`#${id}-count`).textContent = hits.length ? `${hits.length} ${noun}${hits.length === 1 ? "" : "s"}` : `No ${noun}s match. Try a different word or choose All.`;
+    $(`#${id}-list`).innerHTML = hits.map(card).join("");
+  };
+  $(`#${id}-q`).addEventListener("input", run); $(`#${id}-kind`).addEventListener("change", run); run();
+};
+finder("int", INTERVIEWS, ["Interview", "Podcast", "Statement"], "type", i => `<article class="hit"><h3>${esc(i.title)}</h3><p class="note"><b>${esc(i.type)}</b>, ${esc(i.guest)}</p><p>${esc(i.about)}</p>${/^https:\/\//.test(i.link) ? `<p><a href="${esc(i.link)}">Open</a></p>` : ""}</article>`, "result");
+finder("art", ARTICLES, SUBJECTS, "subject", a => `<details class="story"><summary><h3>${esc(a.title)}</h3><span class="note">${esc(a.subject)}, ${esc(a.author)}</span></summary><div class="body">${a.text.map(t => `<p>${esc(t)}</p>`).join("")}</div></details>`, "article");
+all("[data-link]").forEach(e => {
+  const url = LINKS[e.dataset.link], label = esc(e.dataset.label);
+  e.innerHTML = /^https:\/\//.test(url) ? `<a class="btn" href="${esc(url)}">${label}</a>` : `<span class="btn off">${label}: coming soon</span>`;
+});
+$("#email").innerHTML = LINKS.email ? `Email us at <a href="mailto:${esc(LINKS.email)}">${esc(LINKS.email)}</a>` : "Email address coming soon.";
+
+// Home page heart: a field of dots, with pulses spreading from the stethoscope
+const cv = $("#scan"), cx = cv.getContext("2d"), still = matchMedia("(prefers-reduced-motion:reduce)");
+let W = 0, H = 0, dots = [], pos = null, goal = null;
+const inHeart = (x, y) => (x * x + y * y - 1) ** 3 - x * x * y ** 3 <= 0;
+const paint = now => {
+  if (!W) return;
+  const look = getComputedStyle(cv), ink = look.color, violet = look.outlineColor;
+  pos.x += (goal.x - pos.x) * (still.matches ? 1 : .14); pos.y += (goal.y - pos.y) * (still.matches ? 1 : .14);
+  const beat = still.matches ? .35 : (now % 1500) / 1000;          // one lub-dub every 1.5 seconds
+  cx.clearRect(0, 0, W, H); cx.fillStyle = violet;
+  for (const d of dots) {
+    const far = Math.hypot(d.x - pos.x, d.y - pos.y) / W;
+    const wave = Math.exp(-(((far - beat * .75) / .05) ** 2)) + .6 * Math.exp(-(((far - (beat - .3) * .75) / .04) ** 2));
+    cx.globalAlpha = d.heart ? 1 : .3;
+    cx.beginPath(); cx.arc(d.x, d.y, d.gap * (d.heart ? .27 + .2 * Math.min(1, wave) : .08 + .1 * Math.min(1, wave)), 0, 7); cx.fill();
+  }
+  cx.globalAlpha = 1; cx.strokeStyle = ink; cx.lineCap = "round"; cx.lineWidth = 4;
+  const k = W / 520, jx = 62 * k, jy = 108 * k;
+  cx.beginPath(); cx.moveTo(30 * k, 14 * k); cx.quadraticCurveTo(22 * k, 78 * k, jx, jy); cx.quadraticCurveTo(102 * k, 78 * k, 94 * k, 14 * k); cx.stroke();
+  cx.lineWidth = 7; cx.beginPath(); cx.moveTo(jx, jy);
+  cx.bezierCurveTo(jx - 10 * k, H * .75, pos.x - 150 * k, Math.min(H * 1.02, pos.y + 170 * k), pos.x, pos.y); cx.stroke();
+  const disc = (x, y, rad, color) => { cx.fillStyle = color; cx.beginPath(); cx.arc(x, y, rad, 0, 7); cx.fill(); };
+  disc(30 * k, 13 * k, 7 * k, ink); disc(94 * k, 13 * k, 7 * k, ink);
+  disc(pos.x, pos.y, 30 * k, ink); disc(pos.x, pos.y, 22 * k, "#ece4fe"); disc(pos.x, pos.y, 7 * k, "#1d1140");
+};
+const fit = () => {
+  W = cv.clientWidth; H = cv.clientHeight; if (!W) return;
+  const q = Math.min(2, devicePixelRatio || 1); cv.width = W * q; cv.height = H * q; cx.setTransform(q, 0, 0, q, 0, 0);
+  const gap = W / 36; dots = [];
+  for (let y = gap / 2; y < H; y += gap) for (let x = gap / 2; x < W; x += gap)
+    dots.push({ x, y, gap, heart: inHeart((x - W * .56) / (W * .335), (H * .52 - y) / (W * .335)) });
+  pos = { x: W * .4, y: H * .6 }; goal = { ...pos }; paint(0);
+};
+const aim = e => {
+  const b = cv.getBoundingClientRect(), edge = W * .06, keep = (v, max) => Math.max(edge, Math.min(max - edge, v));
+  goal = { x: keep(e.clientX - b.left, W), y: keep(e.clientY - b.top, H) };
+  if (still.matches) paint(0);
+};
+cv.addEventListener("pointermove", aim); cv.addEventListener("pointerdown", aim);
+const sizeWatch = new ResizeObserver(fit); sizeWatch.observe(cv);
+const loop = now => { if (!still.matches) paint(now); requestAnimationFrame(loop); };
+requestAnimationFrame(loop);
+
+// Menu: shows one page at a time
+const show = first => {
+  const name = location.hash.slice(1), page = document.getElementById("p-" + name) || $("#p-home");
+  all(".page").forEach(p => p.hidden = p !== page);
+  all("nav a").forEach(a => "p-" + a.hash.slice(1) === page.id ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
+  if (first !== true) scrollTo(0, 0);
+};
+addEventListener("hashchange", show); show(true);
+}
+</script>
+</body>
+</html>
